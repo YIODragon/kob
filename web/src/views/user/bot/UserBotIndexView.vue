@@ -1,5 +1,5 @@
 <template>
-      <ContentField>
+    <ContentField>
         我的Bot
     </ContentField>
 </template>
@@ -15,5 +15,4 @@ export default {
 </script>
 
 <style scoped>
-
 </style>

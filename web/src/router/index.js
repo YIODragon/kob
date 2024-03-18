@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import PkIndexView from '../views/pk/PkIndexView'
-import RanklistIndexView from '../views/ranklist/RanklistIndexView'
 import RecordIndexView from '../views/record/RecordIndexView'
+import RanklistIndexView from '../views/ranklist/RanklistIndexView'
 import UserBotIndexView from '../views/user/bot/UserBotIndexView'
 import NotFound from '../views/error/NotFound'
 
@@ -9,7 +9,7 @@ const routes = [
   {
     path: "/",
     name: "home",
-    redirect: "/pk/",
+    redirect: "/pk/"
   },
   {
     path: "/pk/",
@@ -33,12 +33,12 @@ const routes = [
   },
   {
     path: "/404/",
-    name: "404_index",
+    name: "404",
     component: NotFound,
   },
   {
     path: "/:catchAll(.*)",
-    redirect: "/404/",
+    redirect: "/404/"
   }
 ]
 

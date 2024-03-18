@@ -1,6 +1,6 @@
 <template>
     <ContentField>
-       404 Not found
+        404 Not Found
     </ContentField>
 </template>
 
@@ -15,5 +15,4 @@ export default {
 </script>
 
 <style scoped>
-
 </style>

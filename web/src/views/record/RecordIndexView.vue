@@ -1,6 +1,6 @@
 <template>
     <ContentField>
-       对局列表
+        对局列表
     </ContentField>
 </template>
 
@@ -15,5 +15,4 @@ export default {
 </script>
 
 <style scoped>
-
 </style>
