@@ -1,5 +1,4 @@
 <template>
-  <div class="window">
     <div class="game-body">
       <MenuView v-if="$store.state.router.router_name === 'menu'" />
       <PkIndexViewVue v-else-if="$store.state.router.router_name === 'pk'" />
@@ -8,7 +7,6 @@
       <RanklistIndexViewVue v-else-if="$store.state.router.router_name === 'ranklist'" />
       <UserBotIndexViewVue v-else-if="$store.state.router.router_name === 'user_bot'" />
     </div>
-  </div>
 </template>
 
 <script>
@@ -52,7 +50,7 @@ export default {
 }
 </script>
 
-<style>
+<style scoped>
 body {
   margin: 0;
 }
