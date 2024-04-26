@@ -8,6 +8,7 @@ import NotFound from '../views/error/NotFound'
 import UserAccountLoginView from '@/views/user/account/UserAccountLoginView.vue'
 import UserAccountRegisterView from '@/views/user/account/UserAccountRegisterView.vue'
 import store from '@/store/index'
+import UserAccountAcWingReceiveCodeView from '@/views/user/account/UserAccountAcWingReceiveCodeView'
 
 const routes = [
   {
@@ -70,6 +71,14 @@ const routes = [
     path: "/user/account/register/",
     name: "user_account_register",
     component: UserAccountRegisterView,
+    meta: {
+      requestAuth: false,
+    }
+  },
+  {
+    path: "/user/account/acwing/web/receive_code/",
+    name: "user_account_acwing_web_receive_code",
+    component: UserAccountAcWingReceiveCodeView,
     meta: {
       requestAuth: false,
     }
