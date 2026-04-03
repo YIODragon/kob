@@ -14,7 +14,7 @@ export default {
         const store = useStore();
 
         $.ajax({
-            url: "https://app5434.acapp.acwing.com.cn/api/user/account/acwing/web/receive_code/",
+            url: "http://127.0.0.1:3000/api/user/account/acwing/web/receive_code/",
             type: "GET",
             data: {
                 code: myRoute.query.code,

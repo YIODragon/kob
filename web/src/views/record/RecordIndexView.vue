@@ -92,7 +92,7 @@ export default {
         const pull_page = page => {
             current_page = page;
             $.ajax({
-                url: "https://app5434.acapp.acwing.com.cn/api/record/getlist/",
+                url: "http://127.0.0.1:3000/api/record/getlist/",
                 data: {
                     page,
                 },
